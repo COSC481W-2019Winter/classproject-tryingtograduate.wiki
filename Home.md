@@ -23,5 +23,5 @@ Two-Week Requirements:
 - Week (2/3): 
 
 ## 5. Message Queue Structure (Josh)
-- Week 1: 
-- Week (2/3): 
+- Week 1: Develop architectural plan for Message Queue
+- Week (2/3): Implement Message Queue
