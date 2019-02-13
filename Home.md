@@ -1,18 +1,27 @@
 Welcome to the classproject-tryingtograduate wiki!
-Communication Methods:
-Face to Face 
-Discussion Board
-Email
-Text
+## Communication Methods:
+- Face to Face 
+- Discussion Board
+- Email
+- Text
 
 Two-Week Requirements:
-1. User Authentication
--Ben
-2. Front End - Message Dashboard (Database Connection)
--Kristal
-3. Front End - Groups Page (Database Connection)
--Tyler
-4. AWS Setup
--Mike
-5. Message Queue Structure
--Josh
+## 1. User Authentication (Ben)
+- Week 1: 
+- Week (2/3): 
+
+## 2. Front End - Message Dashboard (Kristal)
+- Week 1: Complete Code to Connect Dashboard to the Database
+- Week (2/3): Create PHP code to implement MySql Querys/Commands.
+
+## 3. Front End - Groups Page (Tyler)
+- Week 1: 
+- Week (2/3): 
+
+## 4. AWS Setup (Mike)
+- Week 1: 
+- Week (2/3): 
+
+## 5. Message Queue Structure (Josh)
+- Week 1: 
+- Week (2/3): 
