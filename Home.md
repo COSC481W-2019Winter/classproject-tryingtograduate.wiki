@@ -10,8 +10,8 @@ https://db2.emich.edu/~kbledsoe3/COSC481/home/
 
 Two-Week Requirements:
 ## 1. User Authentication (Ben)
-- Week 1: 
-- Week (2/3): 
+- Week 1: Password Hashing
+- Week (2/3): Verification Code Generation
 
 ## 2. Front End - Message Dashboard (Kristal)
 - Week 1: Complete Code to Connect Dashboard to the Database
