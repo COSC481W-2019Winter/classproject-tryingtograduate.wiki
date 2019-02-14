@@ -19,8 +19,8 @@ Two-Week Requirements:
 - Week (2/3): 
 
 ## 4. AWS Setup (Mike)
-- Week 1: 
-- Week (2/3): 
+- Week 1: Complete set-up and testing on linux EC2, Aurora MySQL RDS, NAT Gateway, and VPC. 
+- Week (2/3): Begin importing and testing project files.
 
 ## 5. Message Queue Structure (Josh)
 - Week 1: Develop architectural plan for Message Queue
