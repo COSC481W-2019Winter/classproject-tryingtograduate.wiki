@@ -9,7 +9,7 @@ The appliance can be downloaded [here](https://emich0-my.sharepoint.com/:u:/r/pe
 Please download and install the [VirtualBox extension pack](https://download.virtualbox.org/virtualbox/6.0.4/Oracle_VM_VirtualBox_Extension_Pack-6.0.4.vbox-extpack) after completing the main installation.
 
 More information about VirtualBox can be found [here](https://www.virtualbox.org/wiki/Documentation).
-#### Login
+#### Console Login
 username: dev
 
 password: dev
@@ -17,11 +17,26 @@ password: dev
 root password: dev
 
 MySQL shell: `sudo mysql -u root -pdev`.
-#### Accessing the web server
+#### Accessing the web server from the host machine
 [http://127.0.0.1:8080](http://127.0.0.1:8080)
-#### SSH/SFTP
+#### SSH/SFTP access from the host machine
 ##### Windows PuTTY
+Host Name (or IP address): 127.0.0.1
+
+Port: 2222
+
+Username: dev
+
+Password: dev
+
 ##### Windows FileZilla
+Host: sftp://127.0.0.1
+Username: dev
+
+Password: dev
+
+Port: 2222
+
 ##### Windows PowerShell/OSX/Linux
 `ssh -l dev -p 2222 127.0.0.1`
 
