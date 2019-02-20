@@ -17,9 +17,9 @@ Two-Week Requirements:
 - Week 1: Complete Code to Connect Dashboard to the Database
 - Week (2/3): Create PHP code to implement MySql Querys/Commands.
 
-## 3. Front End - Groups Page (Tyler)
-- Week 1: Implement adding groups and adding users fields for each group.
-- Week (2/3): apply these changes to the database on "save" key.
+## 3. Front End - Groups Page (Tyler) (changed due to layout changes)
+- Week 1: Changing Layout, Implement adding groups field and viewing users fields.
+- Week (2/3): Pulling users from Database, adding users and groups to the Database.
 
 ## 4. AWS Setup (Mike)
 - Week 1: Complete set-up and testing on linux EC2, Aurora MySQL RDS, NAT Gateway, and VPC. 
