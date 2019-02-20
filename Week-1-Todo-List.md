@@ -1,4 +1,6 @@
 ### Josh
+   * Create and deploy MessageQueue database schema
+   * Begin Coding MessageQueue Service along with unit tests and basic interaction with database. 
 ### Tyler:
    * Change Groups page layout for easier user control.
    * Add Groups button adds a new Group to Group Table in DB.
