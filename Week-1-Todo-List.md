@@ -9,3 +9,6 @@
    * Create LAMP aws network with VPC, Subnets, and security groups.
    * Test network with sample code.
    * Look into and set up S3 Bucket as EC2 file system.
+### Kristal:
+   * Change Homepage.php to Homepage.html by creating separate PHP files for SignUp and SignIn, to be called by the HTML code.
+   * Create a PHP file that connects MessageDashboard.html to the db2 database.
