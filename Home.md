@@ -18,7 +18,7 @@ Two-Week Requirements:
 - Week (2/3): Create PHP code to implement MySql Querys/Commands.
 
 ## 3. Front End - Groups Page (Tyler)
-- Week 1: Implement adding users and deleting users fields for each group.
+- Week 1: Implement adding groups and adding users fields for each group.
 - Week (2/3): apply these changes to the database on "save" key.
 
 ## 4. AWS Setup (Mike)
