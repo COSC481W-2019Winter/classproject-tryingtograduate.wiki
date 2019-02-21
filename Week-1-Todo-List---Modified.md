@@ -17,3 +17,7 @@ These todo lists' deadline is Thursday, 2/21!
 ### Kristal:
    * Change Homepage.php to Homepage.html by creating separate PHP files for SignUp and SignIn, to be called by the HTML code: Homepage.php and Homepage.html, and a demo of they work (at least one button on the homepage works)
    * Create a PHP file that connects MessageDashboard.html to the db2 database: define a collection of methods that you are going to implement (not necessarily implemented and tested)
+
+### Ben:
+   * Added PHP extension for password hashing
+   * Tested custom hashing function, modified SQL SELECT's to reflect changes
