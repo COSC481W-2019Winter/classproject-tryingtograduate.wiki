@@ -7,4 +7,4 @@
 ### Kristal
   * Every other team member presents their contribution to the project!
 ### Josh
-  * Absent for good reason...
+  * Absent for good reason...Kristal will present his contribution document.
