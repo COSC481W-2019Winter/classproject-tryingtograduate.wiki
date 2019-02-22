@@ -13,7 +13,7 @@
 ### Kristal:
   * MessageDashboard PHP code to save messages to the MessageQueue with message name, recipiant, & subject. 
   * Work out a javascript/html function to open a "Save As Template" window/popup/textarea. 
-  * Establish a plan to link groups and templates dropdown lists to the database tables.
+  * Figure out how to pass the userId of the person logged in from the Homepage to the MessageDash and Groups pages.
 ### Ben
   * Create function to generate verification code on SignUp
   * Password reset feature on SingIn page
