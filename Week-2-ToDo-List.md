@@ -1,5 +1,7 @@
 ### Josh:
-   *  
+   * Complete MessageQueue implementation.
+   * Implement PHPUnit testing.
+   * Begin research on email integration with MessageQueue
 ### Tyler:
    *
 ### Mike:
