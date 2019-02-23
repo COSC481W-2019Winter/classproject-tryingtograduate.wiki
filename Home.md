@@ -1,7 +1,7 @@
 Welcome to the classproject-tryingtograduate wiki!
 
 Carrier Pigeon Website:
-https://db2.emich.edu/~kbledsoe3/COSC481/home/
+https://db2.emich.edu/~kbledsoe3/WebPage/home/
 ## Communication Methods:
 - Face to Face 
 - Discussion Board
