@@ -12,8 +12,8 @@
   * Have AWS setup for demo: **ok, this is the rubric for your I6**
 ### Kristal:
   * MessageDashboard PHP code to save messages to the MessageQueue with message name, recipiant, & subject: **a short demo**
-  * Work out a javascript/html function to open a "Save As Template" window/popup/textarea: **a short demo?**
-  * Figure out how to pass the userId of the person logged in from the Homepage to the MessageDash and Groups pages: **does this task affect what Tyler is trying to do in his first task?**
+  * Work out a javascript/html function to open a "Save As Template" window/popup/textarea: **a short demo?** (complete 022719)
+  * Figure out how to pass the userId of the person logged in from the Homepage to the MessageDash and Groups pages: **does this task affect what Tyler is trying to do in his first task?** (complete 02/27/19)
 ### Ben
   * Create function to generate verification code on SignUp: **a short demo**
   * Password reset feature on SingIn page: **a short demo**
