@@ -1,6 +1,6 @@
 To make testing the Carrier Pigeon web application easier, we have built an Ubuntu LAMP virtual appliance.
 The appliance can be downloaded [here](https://emich0-my.sharepoint.com/:u:/r/personal/jpeck3_emich_edu/Documents/devlamp/ubuntu-18.04-LAMP.ova?csf=1&e=A9aCPL). The appliance has the git repository cloned, and the database schema in place. The Apache web server is hosting the the WebPage sub directory of the repository (/home/dev/classproject-tryingtograduate/WebPage.)
-#### Oracle virtualBox
+#### Oracle VirtualBox
 ##### download:
 * [Windows](https://download.virtualbox.org/virtualbox/6.0.4/VirtualBox-6.0.4-128413-Win.exe)
 * [OSX](https://download.virtualbox.org/virtualbox/6.0.4/VirtualBox-6.0.4-128413-OSX.dmg)
