@@ -5,7 +5,8 @@
    * Add function to delete selected group.
    * Add select user functionality for FUTURE editing/deletion.
 ### Mike:
-  * 
+  * Add function for password hashing.
+  * Add function for verification code generation.
 ### Kristal:
   * PHP to connect Select Message Dropdown to table data and populate.
   * PHP to connect Select Group Dropdown to table data and populate.
