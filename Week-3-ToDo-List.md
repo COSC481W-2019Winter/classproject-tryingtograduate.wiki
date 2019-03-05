@@ -6,6 +6,7 @@
 ### Mike:
   * 
 ### Kristal:
-  * 
+  * PHP to connect Select Message Dropdown to table data and populate.
+  * PHP to connect Select Group Dropdown to table data and populate.
 ### Ben
   * 
