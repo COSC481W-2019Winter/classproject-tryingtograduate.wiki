@@ -11,5 +11,6 @@
   * Q2 - Getting used to testing php.
   * Q3 - Pull updated files into AWS EC2, reset tables on RDS, and test web page function to complete migration to AWS.
 ### Kristal:
-  * PHP to populate message <textarea> from template stored in the database.
-  * Create external SESSION.PHP that can be called when each page of website loads to connect to DB.
+  * Q1 - Worked on an completed the population of the Select Message and Select Group dropdowns on the Dashboard.
+  * Q2 - I'm blocked by having the time necessary to research the best method to implement functionality.
+  * Q3 - Remove all instances of DB2 access in the PHP code for the homepage as well as the Message Dash. Then replace each instance by "include (../Database.php)" created by josh. Lastly, test for proper function with new connection.
