@@ -1,7 +1,10 @@
-Welcome to the classproject-tryingtograduate wiki!
+## Welcome to the classproject-tryingtograduate wiki!
 
-Carrier Pigeon Website:
-https://db2.emich.edu/~kbledsoe3/WebPage/home/
+## Carrier Pigeon Website
+ * [AWS Homepage Link](ec2-52-14-153-203.us-east-2.compute.amazonaws.com)
+ * [DB2 Homepage Link](https://db2.emich.edu/~kbledsoe3/WebPage/home/)
+ 
+
 ## Communication Methods:
 - Face to Face 
 - Discussion Board
