@@ -16,5 +16,5 @@
   * Q3 - I will finish the implementation and testing of the password hashing method.
 ### Kristal:
   * Q1 -  Remove all instances of DB2 access in the PHP code for the homepage as well as the Message Dash and replaced each instance eith "include (../Database.php)". Tested.
-  * Q2 - 
-  * Q3 - 
+  * Q2 - No blocks here!
+  * Q3 - PHP/JS function for selecting template from dropdown then using the selection to pull the appropriate message from the database, and displaying it on the message dash.
