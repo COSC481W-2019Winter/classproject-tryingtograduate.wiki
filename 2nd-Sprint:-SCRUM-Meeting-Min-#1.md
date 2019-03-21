@@ -7,9 +7,9 @@
    * Q2 - 
    * Q3 - 
 ### Tyler:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - I completed the Carrier Setting option for users. This adds an integer value to Person.carrierID to a contact
+   * Q2 - The only thing that may impede my progress is me working on my independent study this weekend along with my Sprint #2 Tasks.
+   * Q3 - I will be working on the Delete User from Contact method on the Groups page.
 ### Mike:
   * Q1 - 
   * Q2 - 
