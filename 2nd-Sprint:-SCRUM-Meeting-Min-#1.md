@@ -15,6 +15,6 @@
   * Q2 - 
   * Q3 - 
 ### Kristal:
-  * Q1 -  
+  * Q1 -  Remove all instances of DB2 access in the PHP code for the homepage as well as the Message Dash and replaced each instance eith "include (../Database.php)". Tested.
   * Q2 - 
   * Q3 - 
