@@ -3,9 +3,9 @@
    * Q2 - What (if anything) is blocking you from completing the task in Q1?
    * Q3 - What are you going to work on (complete) before the next scrum Meeting?
 ### Josh:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Reconfigured aws_web_setup.sh to properly configure aws instance after repository pull.
+   * Q2 - Nothing blocking at this time
+   * Q3 - Registering the aws instance to an actual internet domain.
 ### Tyler:
    * Q1 - I completed the Carrier Setting option for users. This adds an integer value to Person.carrierID to a contact
    * Q2 - The only thing that may impede my progress is me working on my independent study this weekend along with my Sprint #2 Tasks.
