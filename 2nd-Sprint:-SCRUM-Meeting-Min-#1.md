@@ -11,9 +11,9 @@
    * Q2 - The only thing that may impede my progress is me working on my independent study this weekend along with my Sprint #2 Tasks.
    * Q3 - I will be working on the Delete User from Contact method on the Groups page.
 ### Mike:
-  * Q1 - 
-  * Q2 - 
-  * Q3 - 
+  * Q1 - Completed pull into AWS EC2, reset tables on RDS, and test web page function to complete migration to AWS.
+  * Q2 - Nothing blocking at the moment.
+  * Q3 - I will finish the implementation and testing of the password hashing method.
 ### Kristal:
   * Q1 -  Remove all instances of DB2 access in the PHP code for the homepage as well as the Message Dash and replaced each instance eith "include (../Database.php)". Tested.
   * Q2 - 
