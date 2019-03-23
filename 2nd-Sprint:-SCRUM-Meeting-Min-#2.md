@@ -3,9 +3,9 @@
    * Q2 - What (if anything) is blocking you from completing the task in Q1?
    * Q3 - What are you going to work on (complete) before the next scrum Meeting?
 ### Josh:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Registered tryingtograduate.com domain and configured aws ec2 instance as carrierpigeon.tryingtograduate.com
+   * Q2 - DNS Resolution will fail if the aws ec2 instance changes IP will need to implement Elastic IP on aws ec2 instance to prevent DNS resolution failure.
+   * Q3 - Implement SSL on the aws ec2 instance.
 ### Tyler:
    * Q1 - 
    * Q2 - 
