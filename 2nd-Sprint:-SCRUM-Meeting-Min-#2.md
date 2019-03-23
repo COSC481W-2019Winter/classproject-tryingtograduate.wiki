@@ -15,6 +15,6 @@
   * Q2 - 
   * Q3 - 
 ### Kristal:
-  * Q1 -  
-  * Q2 - 
-  * Q3 - 
+  * Q1 - Attempted and failed to get the code working that will "select" the template dropdown option. 
+  * Q2 - I may need to rewrite some of the code that populates the dropdown in order to make this work.
+  * Q3 - Implement working PHP to select template, pull template data from the db, and output to screen.
