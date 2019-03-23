@@ -15,6 +15,6 @@
   * Q2 - 
   * Q3 - 
 ### Kristal:
-  * Q1 - Attempted and failed to get the code working that will "select" the template dropdown option. 
-  * Q2 - I may need to rewrite some of the code that populates the dropdown in order to make this work.
-  * Q3 - Implement working PHP to select template, pull template data from the db, and output to screen.
+  * Q1 - Finished the code to select the desired template dropdown option and populate the textarea with the message. Formatting is not what it should be.
+  * Q2 - I may need to edit the CSS code associated to the textarea.
+  * Q3 - Get the formatting worked out so that the message displays correctly on the Message Dashboard.
