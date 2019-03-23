@@ -7,9 +7,9 @@
    * Q2 - DNS Resolution will fail if the aws ec2 instance changes IP will need to implement Elastic IP on aws ec2 instance to prevent DNS resolution failure.
    * Q3 - Implement SSL on the aws ec2 instance.
 ### Tyler:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - I have completed the Delete button for Contacts, you can now remove a contacts from a specific group.
+   * Q2 - The only thing that should block me is my other homework for other classes.
+   * Q3 - I will be working on a button to Delete a group from your groups list.
 ### Mike:
   * Q1 - 
   * Q2 - 
