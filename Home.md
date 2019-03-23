@@ -1,7 +1,7 @@
 ## Welcome to the classproject-tryingtograduate wiki!
 
 ## Carrier Pigeon Website
- * [AWS Homepage Link](ec2-52-14-153-203.us-east-2.compute.amazonaws.com)
+ * [AWS Homepage Link](https://tryingtograduate.com)
  * [DB2 Homepage Link](https://db2.emich.edu/~kbledsoe3/WebPage/home/)
  
 
