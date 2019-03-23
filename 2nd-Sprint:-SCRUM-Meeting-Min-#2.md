@@ -13,7 +13,7 @@
 ### Mike:
   * Q1 - Worked on and completed password hashing method, passwords are now stored in DB hashed.
   * Q2 - DB password length will need updated to include the whole password hash.
-  * Q3 - I will be working on a password policy and validation for the password
+  * Q3 - I will be working on a password policy and validation for the password and enable elastic IP on EC2.
 ### Kristal:
   * Q1 - Finished the code to select the desired template dropdown option and populate the textarea with the message. Formatting is not what it should be.
   * Q2 - I may need to edit the CSS code associated to the textarea.
