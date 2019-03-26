@@ -15,6 +15,6 @@
   * Q2 - 
   * Q3 - 
 ### Kristal:
-  * Q1 - Got the formatting worked out so that the message displays correctly on the Message Dashboard when selected from the template dropdown.
+  * Q1 - Got the formatting worked out with PHP and CSS so that the message displays correctly on the Message Dashboard when selected from the template dropdown.
   * Q2 - No Blocks at this Time
   * Q3 - Provide Scrum Master with my progress for PPT presentation on Thursday.
