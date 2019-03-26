@@ -7,9 +7,9 @@
    * Q2 - Nothing blocking
    * Q3 - finish implementing MessageQueue service on AWS EC2.
 ### Tyler:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Finished the Funtional Group Page story, Delete Groups and select Group is complete.
+   * Q2 - Other school projects may block some of my time.
+   * Q3 - Cleaning my code around selecting the group.
 ### Mike:
   * Q1 - 
   * Q2 - 
@@ -17,4 +17,4 @@
 ### Kristal:
   * Q1 - Got the formatting worked out with PHP and CSS so that the message displays correctly on the Message Dashboard when selected from the template dropdown.
   * Q2 - No Blocks at this Time
-  * Q3 - Provide Scrum Master with my progress for PPT presentation on Thursday.
+  * Q3 - Add carrier data to table for carriers listed in dropdown on Groups page
