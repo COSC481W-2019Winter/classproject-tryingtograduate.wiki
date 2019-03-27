@@ -11,9 +11,9 @@
    * Q2 - Other school projects may block some of my time.
    * Q3 - Cleaning my code around selecting the group.
 ### Mike:
-  * Q1 - 
-  * Q2 - 
-  * Q3 - 
+  * Q1 - Set up elastic IP for aws instance and started password policy requirements.
+  * Q2 - Nothing blocking.
+  * Q3 - Finish password policy requirements.
 ### Kristal:
   * Q1 - Got the formatting worked out with PHP and CSS so that the message displays correctly on the Message Dashboard when selected from the template dropdown.
   * Q2 - No Blocks at this Time
