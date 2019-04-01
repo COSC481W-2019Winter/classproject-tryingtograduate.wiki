@@ -7,9 +7,9 @@
    * Q2 - 
    * Q3 - 
 ### Tyler:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Fixed the problems brought up in our previous Sprint. 
+   * Q2 - Other school work is blocking me quite a bit this week. 
+   * Q3 - I will be working on editing previously created contacts 
 ### Mike:
    * Q1 - Migrated AWS to a region that supports SES and registered the domain to enable SES.
    * Q2 - Registering the Domain takes up to 72 hours, on hold until the domain is verified.
