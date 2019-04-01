@@ -3,9 +3,9 @@
    * Q2 - What (if anything) is blocking you from completing the task in Q1?
    * Q3 - What are you going to work on (complete) before the next scrum Meeting?
 ### Josh:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Moved SSL certs to new AWS instance supporting SES, and configure SSL on http service. Modified DNS records to point to new AWS instance and added TXT records for SES registration. Continuing worked on init config for MessageQueue service for AWS instance.
+   * Q2 - Workload at work has pressed my schoolwork time.
+   * Q3 - Finish MessageQueue init config for AWS, begin work MessageQueue to email interface.
 ### Tyler:
    * Q1 - Fixed the problems brought up in our previous Sprint. 
    * Q2 - Other school work is blocking me quite a bit this week. 
