@@ -15,6 +15,6 @@
    * Q2 - 
    * Q3 - 
 ### Kristal:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - I added subject line to the dash page and set it up to populate when a template is selected
+   * Q2 - My block has been that I have been bedridden for the last three days with a terrible cold. Also, I cannot figure out the logic between the groups button, send button, and Message Queue. This is preventing me from writing the PHP.
+   * Q3 - I will work on the send button populating the Message table.
