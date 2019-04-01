@@ -11,9 +11,9 @@
    * Q2 - 
    * Q3 - 
 ### Mike:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Migrated AWS to a region that supports SES and registered the domain to enable SES.
+   * Q2 - Registering the Domain takes up to 72 hours, on hold until the domain is verified.
+   * Q3 - Either test SES and new user creation, selection, and changes when ready or add some validation to homepage.
 ### Kristal:
    * Q1 - I added subject line to the dash page and set it up to populate when a template is selected
    * Q2 - My block has been that I have been bedridden for the last three days with a terrible cold. Also, I cannot figure out the logic between the groups button, send button, and Message Queue. This is preventing me from writing the PHP.
