@@ -15,6 +15,6 @@
    * Q2 - 
    * Q3 - 
 ### Kristal:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Worked on logic for Send button (team input: session variable and sequence code)
+   * Q2 - Time, time, time, time, time. HW for other classes. Having a job.
+   * Q3 - Code Send button to send message to Queue.
