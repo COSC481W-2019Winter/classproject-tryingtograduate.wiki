@@ -7,9 +7,9 @@
    * Q2 - 
    * Q3 - 
 ### Tyler:
-   * Q1 - 
-   * Q2 -  
-   * Q3 - 
+   * Q1 - User's can now view all contacts previously created. 
+   * Q2 - I will be working hard on my Independent Study and other Class work. 
+   * Q3 - I am going to make sure the user's can edit contacts that they previously created.
 ### Mike:
    * Q1 - 
    * Q2 - 
