@@ -3,9 +3,9 @@
    * Q2 - What (if anything) is blocking you from completing the task in Q1?
    * Q3 - What are you going to work on (complete) before the next scrum Meeting?
 ### Josh:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Refactored MessageQueue.php and supporting classes to work with php 5, MessageQueue install and uninstall scripts functioning. Re-registered SES verification TXT DNS entries with Domain registrar.
+   * Q2 - Working long hours ~11hr days slowing work on carrierpigeon
+   * Q3 - finish init script and work on email interface/implementation.
 ### Tyler:
    * Q1 - User's can now view all contacts previously created. 
    * Q2 - I will be working hard on my Independent Study and other Class work. 
