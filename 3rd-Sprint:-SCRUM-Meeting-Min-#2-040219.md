@@ -11,9 +11,9 @@
    * Q2 - I will be working hard on my Independent Study and other Class work. 
    * Q3 - I am going to make sure the user's can edit contacts that they previously created.
 ### Mike:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Waiting on SES verification and looked into steps to send test email.
+   * Q2 - Was on hold for SES verification but just received confirmation for the domain.
+   * Q3 - Will start work on testing SES service and testing changes on contacts page.
 ### Kristal:
    * Q1 - Worked on logic for Send button (team input: session variable and sequence code)
    * Q2 - Time, time, time, time, time. HW for other classes. Having a job.
