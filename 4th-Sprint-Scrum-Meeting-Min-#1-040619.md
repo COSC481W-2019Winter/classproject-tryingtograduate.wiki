@@ -7,9 +7,9 @@
    * Q2 - 
    * Q3 - 
 ### Tyler:
-   * Q1 - 
-   * Q2 -  
-   * Q3 - 
+   * Q1 - We determined what the inconsistency from the aws server and the db2 server. Fixed Carrier Table on both servers
+   * Q2 - The only thing blocking me this weekend is my independent study, I will be workin on it alot this weeked. 
+   * Q3 - I plan to remove the hard coding of the carrier information and allow it to fill from the database.
 ### Mike:
    * Q1 - 
    * Q2 - 
