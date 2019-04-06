@@ -13,7 +13,7 @@
 ### Mike:
    * Q1 - Started process to move SES out of sandbox environment and adding validation to sign-in and sign-up pages
    * Q2 - SES migration will take some time, will notify when done.
-   * Q3 - Will finish validation work on sign-in and replicate for edit contacts page.
+   * Q3 - Will finish validation work on sign-in/sign-up and replicate for edit contacts page.
 ### Kristal:
    * Q1 - Coded Send button to send message to Queue and tested successfully.  Added canned alert messages to signUp.php.
    * Q2 - DB2 is down.  All code testing will need to be done on AWS.
