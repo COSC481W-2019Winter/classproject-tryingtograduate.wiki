@@ -15,6 +15,6 @@
    * Q2 - 
    * Q3 - 
 ### Kristal:
-   * Q1 - Coded Send button to send message to Queue.
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Coded Send button to send message to Queue and tested successfully.  Added canned alert messages to signUp.php.
+   * Q2 - DB2 is down.  All code testing will need to be done on AWS.
+   * Q3 - Perform testing for canned messages, carrier population, and remove hard coded groupId on Message Dash.
