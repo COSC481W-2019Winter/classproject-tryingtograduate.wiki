@@ -3,12 +3,12 @@
    * Q2 - What (if anything) is blocking you from completing the task in Q1?
    * Q3 - What are you going to work on (complete) before the next scrum Meeting?
 ### Josh:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Implemented Mail.php class for MessageQueue phpmailer interface with AWS SES service
+   * Q2 - Work may put constraints on my ability to complete tasks in this sprint.
+   * Q3 - Debug and test Mail.php preform integration test from Message Dashboard -> DB -> MessageQueue -> SES.
 ### Tyler:
-   * Q1 - We determined what the inconsistency from the aws server and the db2 server. Fixed Carrier Table on both servers
-   * Q2 - The only thing blocking me this weekend is my independent study, I will be workin on it alot this weeked. 
+   * Q1 - We determined what the inconsistency from the AWS server and the DB2 server. Fixed Carrier Table on both servers
+   * Q2 - The only thing blocking me this weekend is my independent study, I will be working on it a lot this weeked. 
    * Q3 - I plan to remove the hard coding of the carrier information and allow it to fill from the database.
 ### Mike:
    * Q1 - Started process to move SES out of sandbox environment and adding validation to sign-in and sign-up pages
