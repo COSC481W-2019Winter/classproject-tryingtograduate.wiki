@@ -1,1 +1,20 @@
-1
+### Questions:
+   * Q1 - What did you work on (complete)since the last SCRUM meeting?
+   * Q2 - What (if anything) is blocking you from completing the task in Q1?
+   * Q3 - What are you going to work on (complete) before the next scrum Meeting?
+### Josh:
+   * Q1 - 
+   * Q2 - 
+   * Q3 - 
+### Tyler:
+   * Q1 - 
+   * Q2 -  
+   * Q3 - 
+### Mike:
+   * Q1 - 
+   * Q2 - 
+   * Q3 - 
+### Kristal:
+   * Q1 - Successfully implemented pre-written messages for all new users, populated carrier table with 10 additional email addresses, and removed all hard coded vars on Message Dash (groupId, uniqueId).
+   * Q2 - No blocks this week.  
+   * Q3 - Perform more testing on Carrier dynamic population and editing users per the Sprint 4 task list.
