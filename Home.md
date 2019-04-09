@@ -1,5 +1,7 @@
 ## Welcome to the classproject-tryingtograduate wiki!
 
+## Slogan: Small business communication made simple!
+
 ## Carrier Pigeon Website
  * [AWS Homepage Link](https://tryingtograduate.com)
  * [DB2 Homepage Link](https://db2.emich.edu/~kbledsoe3/WebPage/home/)
