@@ -11,9 +11,9 @@
    * Q2 -  
    * Q3 - 
 ### Mike:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Wrote and tested validation of signin and signup page and worked on SES migration out of sandbox environment.
+   * Q2 - SES may be delayed based on AWS response.
+   * Q3 - Push validation info, test message template operation, and keep working with SES.
 ### Kristal:
    * Q1 - Successfully implemented pre-written messages for all new users, populated carrier table with 10 additional email addresses, and removed all hard coded vars on Message Dash (groupId, uniqueId).
    * Q2 - No blocks this week.  
