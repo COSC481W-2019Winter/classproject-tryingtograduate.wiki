@@ -1,6 +1,9 @@
 ## Welcome to the classproject-tryingtograduate wiki!
 
-## Slogan: Small business communication made simple!
+## Slogan: 
+ * Small business communication made simple!
+ * Alert! Carrier Pigeon has a solution for you!
+
 
 ## Carrier Pigeon Website
  * [AWS Homepage Link](https://tryingtograduate.com)
