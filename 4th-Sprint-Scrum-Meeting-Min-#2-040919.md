@@ -7,9 +7,9 @@
    * Q2 - Have had long days at work over the past week, constraints on time for Carrier Pigeon project.
    * Q3 - Implement PHPmailer exception handling (detailed reporting for multi send), attempt single SMS message as proof of concept.
 ### Tyler:
-   * Q1 - 
-   * Q2 -  
-   * Q3 - 
+   * Q1 - Changed Carrier DropDown to pull from Carrier Table. Tested Adding and Editing Contacts on DB2 and AWS. 
+   * Q2 - I am being blocked by other classes and my independent Study.
+   * Q3 - I will be cleaning up the debugging alerts, adding checks for inserting data for contacts. 
 ### Mike:
    * Q1 - Wrote and tested validation of signin and signup page and worked on SES migration out of sandbox environment.
    * Q2 - SES may be delayed based on AWS response.
