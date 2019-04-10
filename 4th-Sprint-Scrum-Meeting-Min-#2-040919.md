@@ -3,9 +3,9 @@
    * Q2 - What (if anything) is blocking you from completing the task in Q1?
    * Q3 - What are you going to work on (complete) before the next scrum Meeting?
 ### Josh:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Completed Message Queue PHPmailer SES interconnection, tested single and multi recipient messaging, added timestamp to logging and reformatted log entries, implemented sender report email.
+   * Q2 - Have had long days at work over the past week, constraints on time for Carrier Pigeon project.
+   * Q3 - Implement PHPmailer exception handling (detailed reporting for multi send), attempt single SMS message as proof of concept.
 ### Tyler:
    * Q1 - 
    * Q2 -  
