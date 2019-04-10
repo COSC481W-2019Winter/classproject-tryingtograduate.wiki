@@ -1,8 +1,7 @@
 ## Welcome to the classproject-tryingtograduate wiki!
 
 ## Slogan: 
- * Small business communication made simple!
- * Alert! Carrier Pigeon has a solution for you!
+ * Communication made simple!
 
 
 ## Carrier Pigeon Website
