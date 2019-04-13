@@ -1,0 +1,20 @@
+### Questions:
+   * Q1 - What did you work on (complete)since the last SCRUM meeting?
+   * Q2 - What (if anything) is blocking you from completing the task in Q1?
+   * Q3 - What are you going to work on (complete) before the next scrum Meeting?
+### Josh:
+   * Q1 - 
+   * Q2 - 
+   * Q3 - 
+### Tyler:
+   * Q1 - 
+   * Q2 - 
+   * Q3 - 
+### Mike:
+   * Q1 - 
+   * Q2 - 
+   * Q3 - 
+### Kristal:
+   * Q1 - Testing Email/SMS. Fixed "User IS NULL" bug on dash. Removed phone# field and Verification Code from SignUp. Moved floating Edit Groups button to div at bottom of message box on dash.
+   * Q2 - Two papers to write fro CTAC124. Homework project for OS. Test in OS on Monday.  
+   * Q3 - Refactor code that uses MAX value only, to include user specific data to avoid overlap.
