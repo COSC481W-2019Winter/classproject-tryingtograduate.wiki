@@ -11,9 +11,9 @@
    * Q2 - 
    * Q3 - 
 ### Mike:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - fixed and added regex to home and message dash and tested, tested message sending, troubleshoot network issues.
+   * Q2 - Another group project.
+   * Q3 - work on implementing verification email.
 ### Kristal:
    * Q1 - Testing Email/SMS. Fixed "User IS NULL" bug on dash. Removed phone# field and Verification Code from SignUp. Moved floating Edit Groups button to div at bottom of message box on dash. Created a new Verification webpage to route to when code is sent to user email.
    * Q2 - Two papers to write fro CTAC124. Homework project for OS. Test in OS on Monday.  
