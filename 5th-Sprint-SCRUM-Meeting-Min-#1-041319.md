@@ -5,7 +5,7 @@
 ### Josh:
    * Q1 - Determined cause of random message send failures, and implemented fixes. Implemented and tested logic for sending SMS messages. Implemented and tested message garbage collection. refactored log and report output for improved readability. Implemented and tested logic for more detailed message reporting and logging. 
    * Q2 - There is nothing blocking at this time.
-   * Q3 - Refactor schema to eliminate unnecessary columns from table. Assist Team with outstanding tasks and bug fixes.
+   * Q3 - Refactor schema to eliminate unnecessary columns from tables. Assist Team with outstanding tasks and bug fixes.
 ### Tyler:
    * Q1 - 
    * Q2 - 
