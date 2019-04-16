@@ -11,9 +11,9 @@
    * Q2 - Working on my independent study tonight and tomorrow morning, after that all clear
    * Q3 - Working on the "assign to new group" SQL sub query, struggling to find the solution.
 ### Mike:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - implemented message queue updates with verification code on sign-in.
+   * Q2 - Working on another group project.
+   * Q3 - Will work on updating person when verification code is entered and redirect to home page.
 ### Kristal:
    * Q1 - Updated code on dash that uses MAX value only, to include user specific data to avoid overlap. Wrote an alternative option and put it in the comments in case we need it.
    * Q2 - OS class Final project and Final Exam.  Last paper due for CTAC 124.
