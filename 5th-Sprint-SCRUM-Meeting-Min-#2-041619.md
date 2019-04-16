@@ -3,7 +3,7 @@
    * Q2 - What (if anything) is blocking you from completing the task in Q1?
    * Q3 - What are you going to work on (complete) before the next scrum Meeting?
 ### Josh:
-   * Q1 -  
+   * Q1 - Refactored schema, removing unused columns 
    * Q2 - 
    * Q3 - 
 ### Tyler:
