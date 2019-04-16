@@ -7,9 +7,9 @@
    * Q2 - 
    * Q3 - 
 ### Tyler:
-   * Q1 - 
-   * Q2 -  
-   * Q3 -  
+   * Q1 - Finished the Groups Page SQL injection and Regex. 
+   * Q2 - Working on my independent study tonight and tomorrow morning, after that all clear
+   * Q3 - Working on the "assign to new group" SQL sub query, struggling to find the solution.
 ### Mike:
    * Q1 - 
    * Q2 - 
