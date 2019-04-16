@@ -7,9 +7,9 @@
    * Q2 - There is nothing blocking at this time.
    * Q3 - Refactor schema to eliminate unnecessary columns from tables. Assist Team with outstanding tasks and bug fixes.
 ### Tyler:
-   * Q1 - 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Added regex to groups page, tested and verified. 
+   * Q2 - The only thing blocking me is my other class work.  
+   * Q3 - Working in perfecting the edit contact fields. 
 ### Mike:
    * Q1 - fixed and added regex to home and message dash and tested, tested message sending, troubleshoot network issues.
    * Q2 - Another group project.
