@@ -3,9 +3,9 @@
    * Q2 - What (if anything) is blocking you from completing the task in Q1?
    * Q3 - What are you going to work on (complete) before the next scrum Meeting?
 ### Josh:
-   * Q1 - Refactored schema, removing unused columns 
-   * Q2 - 
-   * Q3 - 
+   * Q1 - Refactored schema removing unused columns, Implemented logic in the MessageQueue to support verification email process, Added additional comments to message queue code.
+   * Q2 - Nothing blocking at this time.
+   * Q3 - Assist with front end verification email process code. Add comments to Mail.php
 ### Tyler:
    * Q1 - Finished the Groups Page SQL injection and Regex. 
    * Q2 - Working on my independent study tonight and tomorrow morning, after that all clear
