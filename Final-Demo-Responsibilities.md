@@ -1,5 +1,5 @@
 ### Demo Video
-  *  Kristal
+  *  Tyler
 ### Introduce our Team & Product (PP)
   *  Kristal
 ### Present Requirements Document and Graphs (PP)
