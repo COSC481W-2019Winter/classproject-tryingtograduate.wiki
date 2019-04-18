@@ -8,6 +8,6 @@
   *  Mike
 ### Live Demo of Creating/Editing/Deleting Groups & Creating/Editing/Deleting Contacts.
   *  Tyler
-### Live Demo of Dashboard, Templates/Original Messages, Utilizing Groups Already Created, Sending, Proof of Receipt
+### Live Demo of Dashboard, Templates/Original Messages, Utilizing Groups Already Created, Sending Email/SMS, Proof of Receipt for each.
   *  Josh
 
