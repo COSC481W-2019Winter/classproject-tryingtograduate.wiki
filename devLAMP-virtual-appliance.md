@@ -1,5 +1,4 @@
-To make testing the Carrier Pigeon web application easier, we have built an Ubuntu LAMP virtual appliance.
-The appliance can be downloaded here (virtual appliance no longer available). The appliance has the git repository cloned, and the database schema in place. The Apache web server is hosting the the WebPage sub directory of the repository (/home/dev/classproject-tryingtograduate/WebPage.)
+To make testing the Carrier Pigeon web application easier, we have built an Ubuntu LAMP virtual appliance **(virtual appliance no longer available)**. The appliance has the git repository cloned, and the database schema in place. The Apache web server is hosting the WebPage sub directory of the repository (/home/dev/classproject-tryingtograduate/WebPage.)
 #### Oracle VirtualBox
 ##### download:
 * [Windows](https://download.virtualbox.org/virtualbox/6.0.4/VirtualBox-6.0.4-128413-Win.exe)
@@ -41,5 +40,5 @@ Port: 2222
 `ssh -l dev -p 2222 127.0.0.1`
 
 #### Git
-Push updates from the appliance to GitHub is not a recommend. However, it will work as long as the ssh public key (/home/dev/.ssh/id_rsa.pub) is valid and registered. If you wish to push updates to GitHub using the appliance please delete the public and private ssh keys (id_rsa, id_rsa.pub) and run `ssh-keygen` to create new ones. Then copy the contents of the new id_rsa.pub file to your GitHub SSH Keys.
+Pushing updates from the appliance to GitHub is not a recommend; however, it will work as long as the ssh public key (/home/dev/.ssh/id_rsa.pub) is valid and registered. If you wish to push updates to GitHub using the appliance please delete the public and private ssh keys (id_rsa, id_rsa.pub) and run `ssh-keygen` to create new ones. Then copy the contents of the new id_rsa.pub file to your GitHub SSH Keys.
 More information about git and the git CLI can be found [here](https://git-scm.com/doc).
