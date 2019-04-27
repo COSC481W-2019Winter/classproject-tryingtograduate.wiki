@@ -7,8 +7,8 @@
  * [CarrierPigeon Demo Link](https://www.youtube.com/watch?v=mFRfAG2s2hQ)
 
 ## Carrier Pigeon Website
- * [AWS Homepage Link](https://tryingtograduate.com)
- * [DB2 Homepage Link](https://db2.emich.edu/~kbledsoe3/WebPage/home/)
+ * [AWS Homepage Link]()
+ * [DB2 Homepage Link]()
  
 
 ## Communication Methods:
